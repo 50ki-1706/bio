@@ -1,6 +1,6 @@
 ---
 name: design-system
-description: A design system for styling
+description: 'Design system and styling guide. Use when: applying colors and styles to components, defining themes, creating consistent visual designs with the project color palette.'
 ---
 
 以下のスタイルを採用してください。
